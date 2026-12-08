@@ -14,9 +14,9 @@ const TEAM = {
 // Newest first. Set pinned: true to keep one at the top.
 const ANNOUNCEMENTS = [
   {
-    date: "2026-11-21",
-    title: "Great game today, Chiefs!",
-    body: "Congratulations to all our players on a great game against the Bills this morning! Thanks to every parent and family member who came out to cheer. Next up: practice Wednesday, November 25 at 6:00 PM on Field 4 at Sports Park, then our game against the Raiders on Saturday, December 5 at 10:00 AM at Citizens Park. Go Chiefs!",
+    date: "2026-12-08",
+    title: "Game week: Bears Wednesday, Bills Saturday",
+    body: "Two games this week! Wednesday, December 9 at 6:00 PM vs. the Bears at Sports Park (New Fields – Football Middle/West). No practice Wednesday — the game replaces it. Saturday, December 12 at 10:00 AM vs. the Bills at Citizens Park, Field 4. Snacks: Giselle & Noah on Wednesday, Maribel on Saturday. Thanks to Winston for snacks at last Saturday's game. Go Chiefs!",
     pinned: true,
   },
 ];
@@ -59,7 +59,7 @@ const SCHEDULE = [
   // Games — Team 1 (Chiefs)
   { date: "2026-11-18", time: "18:00", type: "game", opponent: "Bears", field: "sportspark", spot: "New Fields – Soccer West", result: "Canceled (weather)" },
   { date: "2026-11-21", time: "10:00", type: "game", opponent: "Bills", field: "citizens", spot: "Field 2", result: "Played" },
-  { date: "2026-12-05", time: "10:00", type: "game", opponent: "Raiders", field: "citizens", spot: "Field 2", snack: "Winston" },
+  { date: "2026-12-05", time: "10:00", type: "game", opponent: "Raiders", field: "citizens", spot: "Field 2", snack: "Winston", result: "Played" },
   { date: "2026-12-09", time: "18:00", type: "game", opponent: "Bears", field: "sportspark", spot: "New Fields – Football Middle/West", snack: "Giselle & Noah" },
   { date: "2026-12-12", time: "10:00", type: "game", opponent: "Bills", field: "citizens", spot: "Field 4", snack: "Maribel" },
   { date: "2026-12-19", time: "10:00", type: "game", opponent: "Raiders", field: "citizens", spot: "Field 4", snack: "Damien" },
@@ -78,8 +78,8 @@ const SCHEDULE = [
 // Spanish versions of the text above, used by the "Español" button.
 // Left side must match the English text exactly. Anything not listed stays in English.
 const SPANISH = {
-  "Great game today, Chiefs!": "¡Gran partido hoy, Chiefs!",
-  "Congratulations to all our players on a great game against the Bills this morning! Thanks to every parent and family member who came out to cheer. Next up: practice Wednesday, November 25 at 6:00 PM on Field 4 at Sports Park, then our game against the Raiders on Saturday, December 5 at 10:00 AM at Citizens Park. Go Chiefs!": "¡Felicidades a todos nuestros jugadores por un gran partido contra los Bills esta mañana! Gracias a todos los padres y familiares que vinieron a animar. Lo que sigue: práctica el miércoles 25 de noviembre a las 6:00 p.m. en el Campo 4 de Sports Park, y luego nuestro partido contra los Raiders el sábado 5 de diciembre a las 10:00 a.m. en Citizens Park. ¡Vamos Chiefs!",
+  "Game week: Bears Wednesday, Bills Saturday": "Semana de partidos: Bears el miércoles, Bills el sábado",
+  "Two games this week! Wednesday, December 9 at 6:00 PM vs. the Bears at Sports Park (New Fields – Football Middle/West). No practice Wednesday — the game replaces it. Saturday, December 12 at 10:00 AM vs. the Bills at Citizens Park, Field 4. Snacks: Giselle & Noah on Wednesday, Maribel on Saturday. Thanks to Winston for snacks at last Saturday's game. Go Chiefs!": "¡Dos partidos esta semana! Miércoles 9 de diciembre a las 6:00 p.m. contra los Bears en Sports Park (Campos Nuevos – Fútbol Americano Centro/Oeste). No hay práctica el miércoles — el partido la reemplaza. Sábado 12 de diciembre a las 10:00 a.m. contra los Bills en Citizens Park, Campo 4. Merienda: Giselle y Noah el miércoles, Maribel el sábado. Gracias a Winston por la merienda del sábado pasado. ¡Vamos Chiefs!",
   "Played": "Jugado",
   "Citizens Park": "Citizens Park",
   "Fields 1–4. Our Saturday games are on Field 2 (bottom left) and Field 4 (top, next to the basketball courts). Parking lot is off N Thompson Ave.": "Campos 1–4. Nuestros partidos de los sábados son en el Campo 2 (abajo a la izquierda) y el Campo 4 (arriba, junto a las canchas de básquetbol). El estacionamiento está sobre N Thompson Ave.",
